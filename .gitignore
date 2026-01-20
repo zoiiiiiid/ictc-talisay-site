@@ -1,0 +1,18 @@
+# Runtime uploads (do not commit)
+PUBLIC_HTML/uploads/
+PUBLIC_HTML/uploads/news/
+
+# Logs
+PUBLIC_HTML/data/inquiries.log
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.log
+
+# IDEs
+.vscode/
+.idea/
+
+# Optional: if you use Composer later
+/vendor/
